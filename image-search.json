@@ -1,0 +1,31 @@
+{
+  "provider": "Fandom",
+  "baseApi": "https://chiikawa.fandom.com/api.php",
+  "queries": {
+    "chiikawa": "Chiikawa",
+    "hachiware": "Hachiware",
+    "usagi": "Usagi",
+    "momonga": "Momonga",
+    "kurimanju": "Kurimanju",
+    "rakko": "Rakko",
+    "shisa": "Shisa",
+    "kani-furuhonya": "Kani",
+    "pochette-armor": "Pochette Armor",
+    "labor-armor": "Labor Armor",
+    "ramen-armor": "Ramen Armor",
+    "anoko": "Anoko",
+    "kabutomushi": "Kabutomushi",
+    "deka-tsuyo": "Deka-tsuyo",
+    "subjugation": "Subjugation",
+    "weeding-exam": "Weeding Exam",
+    "labor-system": "Labor",
+    "rou-ramen": "Rou",
+    "pajama-parties": "Pajama Parties",
+    "black-shooting-star": "Black Shooting Star",
+    "siren-island": "Siren Island",
+    "kabutomushi-arc": "Kabutomushi",
+    "body-swap-hint": "Momonga",
+    "food-moments": "Food",
+    "certification-growth": "Certification"
+  }
+}
